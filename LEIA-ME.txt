@@ -1,0 +1,22 @@
+ECOSISTEMA MATRIZ EDUCACIONAL 360º — EDIÇÃO REDE PÚBLICA
+
+O QUE TEM NESTA VERSÃO
+- Só os módulos úteis para escola pública: SisME, PROAE, PAE, RASE, SIADI, SADE,
+  SEDE, CONECTA, GERESC e SIMPRED. Saíram FINESC (mensalidade/inadimplência) e CRME (matrícula/rematrícula).
+- Pacotes: Aprendizagem e Permanência • Gestão da Escola Pública • Secretaria e Rede Completa.
+- Textos com a linguagem da rede: recomposição, busca ativa, SPAECE/SAEB, metas.
+- Seção "Implantação": diagnóstico → piloto → resultados → contratação formal → ampliação.
+- Diagnóstico com perguntas da rede pública; formulário pede cargo, escola/secretaria e município.
+- 5 assistentes (Sabiá, Carcará, Jandaia, Asa-Branca e Galo-de-campina), no mesmo modelo do Semear SPAECE:
+  menu de perguntas, busca, "Me leve até lá", "Quero este pacote" e "Abrir WhatsApp".
+
+PARA EDITAR UMA RESPOSTA DOS ASSISTENTES
+Abra agentes-conteudo.js e altere só o texto entre aspas.
+
+REVISE ANTES DE DIVULGAR
+Algumas respostas descrevem como a implantação funciona (piloto, formação, aproveitar as listas de
+turmas da rede, acesso por perfil, relatórios anonimizados). Confirme que é isso que você oferece.
+
+DEPOIS DE PUBLICAR
+Em index.html, troque og-ecosistema-1200x630.jpg pelo endereço completo da imagem
+(https://cincoregioes-star.github.io/ecossistema-matriz-rede-publica/og-ecosistema-1200x630.jpg).
