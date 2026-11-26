@@ -17,6 +17,5 @@ REVISE ANTES DE DIVULGAR
 Algumas respostas descrevem como a implantação funciona (piloto, formação, aproveitar as listas de
 turmas da rede, acesso por perfil, relatórios anonimizados). Confirme que é isso que você oferece.
 
-DEPOIS DE PUBLICAR
-Em index.html, troque og-ecosistema-1200x630.jpg pelo endereço completo da imagem
-(https://cincoregioes-star.github.io/ecossistema-matriz-rede-publica/og-ecosistema-1200x630.jpg).
+ENDEREÇO DO SITE
+https://cincoregioes-star.github.io/ecossistema-matriz-rede-publica/
